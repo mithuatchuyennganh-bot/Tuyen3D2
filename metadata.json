@@ -1,0 +1,7 @@
+{
+  "name": "Tuyen3D2",
+  "description": "Biến các bức vẽ phác thảo 2D thành ý tưởng sản phẩm 3D sống động và hướng dẫn chế tác từ vật liệu tái chế nông thôn.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
